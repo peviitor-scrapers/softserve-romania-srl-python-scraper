@@ -1,0 +1,135 @@
+{
+  "updated_at": "2026-12-10T09:35:23.021520+00:00",
+  "jobs": [
+    {
+      "url": "https://mediere.anofm.ro/app/module/mediere/job/3422154",
+      "title": "PROGRAMATOR",
+      "company": "SOFTSERVE ROMANIA S.R.L.",
+      "cif": "45840768",
+      "date": "2026-12-10T09:35:23Z",
+      "status": "scraped",
+      "location": [
+        "București"
+      ],
+      "workmode": "remote",
+      "expirationdate": "2027-03-19T23:59:59Z"
+    },
+    {
+      "url": "https://mediere.anofm.ro/app/module/mediere/job/3422165",
+      "title": "MANAGER PROIECT INFORMATIC",
+      "company": "SOFTSERVE ROMANIA S.R.L.",
+      "cif": "45840768",
+      "date": "2026-12-10T09:35:23Z",
+      "status": "scraped",
+      "location": [
+        "București"
+      ],
+      "workmode": "remote",
+      "expirationdate": "2027-03-19T23:59:59Z"
+    },
+    {
+      "url": "https://mediere.anofm.ro/app/module/mediere/job/3423682",
+      "title": "MANAGER PROIECT INFORMATIC",
+      "company": "SOFTSERVE ROMANIA S.R.L.",
+      "cif": "45840768",
+      "date": "2026-12-10T09:35:23Z",
+      "status": "scraped",
+      "location": [
+        "București"
+      ],
+      "workmode": "remote",
+      "expirationdate": "2027-07-01T23:59:59Z"
+    },
+    {
+      "url": "https://mediere.anofm.ro/app/module/mediere/job/3423685",
+      "title": "Inginer de date complexe (big data)",
+      "company": "SOFTSERVE ROMANIA S.R.L.",
+      "cif": "45840768",
+      "date": "2026-12-10T09:35:23Z",
+      "status": "scraped",
+      "location": [
+        "București"
+      ],
+      "workmode": "remote",
+      "expirationdate": "2027-07-01T23:59:59Z"
+    },
+    {
+      "url": "https://mediere.anofm.ro/app/module/mediere/job/3423689",
+      "title": "PROIECTANT SISTEME INFORMATICE",
+      "company": "SOFTSERVE ROMANIA S.R.L.",
+      "cif": "45840768",
+      "date": "2026-12-10T09:35:23Z",
+      "status": "scraped",
+      "location": [
+        "București"
+      ],
+      "workmode": "on-site",
+      "expirationdate": "2027-06-30T23:59:59Z"
+    },
+    {
+      "url": "https://mediere.anofm.ro/app/module/mediere/job/3433094",
+      "title": "MANAGER PROIECT INFORMATIC",
+      "company": "SOFTSERVE ROMANIA S.R.L.",
+      "cif": "45840768",
+      "date": "2026-12-10T09:35:23Z",
+      "status": "scraped",
+      "location": [
+        "București"
+      ],
+      "workmode": "remote",
+      "expirationdate": "2027-05-28T23:59:59Z"
+    },
+    {
+      "url": "https://mediere.anofm.ro/app/module/mediere/job/3433603",
+      "title": "MANAGER PROIECT INFORMATIC",
+      "company": "SOFTSERVE ROMANIA S.R.L.",
+      "cif": "45840768",
+      "date": "2026-12-10T09:35:23Z",
+      "status": "scraped",
+      "location": [
+        "București"
+      ],
+      "workmode": "remote",
+      "expirationdate": "2027-06-01T23:59:59Z"
+    },
+    {
+      "url": "https://mediere.anofm.ro/app/module/mediere/job/3433621",
+      "title": "MANAGER PROIECT INFORMATIC",
+      "company": "SOFTSERVE ROMANIA S.R.L.",
+      "cif": "45840768",
+      "date": "2026-12-10T09:35:23Z",
+      "status": "scraped",
+      "location": [
+        "București"
+      ],
+      "workmode": "on-site",
+      "expirationdate": "2027-06-01T23:59:59Z"
+    },
+    {
+      "url": "https://mediere.anofm.ro/app/module/mediere/job/3433631",
+      "title": "MANAGER PROIECT INFORMATIC",
+      "company": "SOFTSERVE ROMANIA S.R.L.",
+      "cif": "45840768",
+      "date": "2026-12-10T09:35:23Z",
+      "status": "scraped",
+      "location": [
+        "București"
+      ],
+      "workmode": "remote",
+      "expirationdate": "2027-06-01T23:59:59Z"
+    },
+    {
+      "url": "https://mediere.anofm.ro/app/module/mediere/job/3433638",
+      "title": "MANAGER PROIECT INFORMATIC",
+      "company": "SOFTSERVE ROMANIA S.R.L.",
+      "cif": "45840768",
+      "date": "2026-12-10T09:35:23Z",
+      "status": "scraped",
+      "location": [
+        "București"
+      ],
+      "workmode": "remote",
+      "expirationdate": "2027-06-01T23:59:59Z"
+    }
+  ]
+}
